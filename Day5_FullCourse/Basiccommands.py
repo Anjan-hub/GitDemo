@@ -12,6 +12,9 @@ driver.maximize_window()
 driver.find_element(By.XPATH,"//*[@id='Tabbed']/a/button").click()
 
 print(driver.title)
+
+print(driver.title)
+print(driver.title)
 print(driver.current_url)
 
 time.sleep(5)
