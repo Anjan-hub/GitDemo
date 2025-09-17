@@ -27,9 +27,9 @@ wait = WebDriverWait(driver,10)
 wait.until(expected_conditions.presence_of_element_located((By.LINK_TEXT, "India")))
 driver.find_element(By.LINK_TEXT,"India").click()
 driver.find_element(By.CSS_SELECTOR, ".btn-success.btn-lg").click()
-message = driver.find_element(By.XPATH, "//div[@class='alert alert-success alert-dismissible']").text
-print(message)               
-assert "Success! Thank you!" in message
+alert_message = driver.find_element(By.XPATH, "//div[@class='alert alert-success alert-dismissible']").text
+print(alert_message)
+assert "Success! Thank you!" in alert_message
                            
 
 
